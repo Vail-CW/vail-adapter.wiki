@@ -1,5 +1,9 @@
 # Photos
 
+## Plugged into a computer
+
+![How I normally use it](https://lh3.googleusercontent.com/pw/ACtC-3d9xbLxL23QeLm-3gy3-Yt0VHE3IlQ-qyMDqTfdF6Bo7fHkkokACdIs68pmXevu14VzrrCeKj1JmRUiekUNiZe9J9rYIh_pTagvCbKSzpY8Ynp1m6cF4G_jTvtiU5eRtoNCsmU5OLy2SR9kYcCDYSt-AA=s1471-no)
+
 ## Normal mode
 
 You only want a jumper on pin 9 if you're using Firefox.
@@ -16,6 +20,3 @@ If you are using Firefox, you need to enable Keyboard mode by connecting pin 9 t
 
 ![Key and paddle](https://lh3.googleusercontent.com/pw/ACtC-3eSwHgssaVJXBv0_kYcR_4KtHCbSZsg0G1fPVClOb3UDYk2psGSsShnCh1y3O5XtUVtXmi2qGZhqpAhHfSLDKossJ4l55jVy7fIJ5wePz0rh_fD3lQv4VL3WsyYE1HRklCC1z_3Of2o0hGnyyDbmi6AGQ=w1039-h1471-no)
 
-## Plugged into a computer
-
-![How I normally use it](https://lh3.googleusercontent.com/pw/ACtC-3d9xbLxL23QeLm-3gy3-Yt0VHE3IlQ-qyMDqTfdF6Bo7fHkkokACdIs68pmXevu14VzrrCeKj1JmRUiekUNiZe9J9rYIh_pTagvCbKSzpY8Ynp1m6cF4G_jTvtiU5eRtoNCsmU5OLy2SR9kYcCDYSt-AA=s1471-no)
