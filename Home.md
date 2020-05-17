@@ -10,8 +10,12 @@ You only want a jumper on pin 9 if you're using Firefox.
 
 If you are using Firefox, you need to enable Keyboard mode by connecting pin 9 to ground. They're working on adding MIDI, but it's not there yet as of April 2020.
 
-![With pin 9 jumper](https://lh3.googleusercontent.com/pw/ACtC-3coAZ_h3wzUBgf8HfH2VRvBvmXERAieFXBvkdRUberZQZ3IJO1NBzM_PL-HEeAvjOACf6d30cU6towqd_xT6AIlIYppLRhv4B0QeB4IwTJ3q5_H_osa3iykztkp336OVaLmk_M-SIzHslEJVin2zKvvVA=w1665-h1428-no?authuser=0)
+![With pin 9 jumper](https://lh3.googleusercontent.com/pw/ACtC-3coAZ_h3wzUBgf8HfH2VRvBvmXERAieFXBvkdRUberZQZ3IJO1NBzM_PL-HEeAvjOACf6d30cU6towqd_xT6AIlIYppLRhv4B0QeB4IwTJ3q5_H_osa3iykztkp336OVaLmk_M-SIzHslEJVin2zKvvVA=w1665-h1428-no)
 
 ## With a key and paddle connected:
 
-![Key and paddle](https://lh3.googleusercontent.com/pw/ACtC-3eSwHgssaVJXBv0_kYcR_4KtHCbSZsg0G1fPVClOb3UDYk2psGSsShnCh1y3O5XtUVtXmi2qGZhqpAhHfSLDKossJ4l55jVy7fIJ5wePz0rh_fD3lQv4VL3WsyYE1HRklCC1z_3Of2o0hGnyyDbmi6AGQ=w1039-h1471-no?authuser=0)
+![Key and paddle](https://lh3.googleusercontent.com/pw/ACtC-3eSwHgssaVJXBv0_kYcR_4KtHCbSZsg0G1fPVClOb3UDYk2psGSsShnCh1y3O5XtUVtXmi2qGZhqpAhHfSLDKossJ4l55jVy7fIJ5wePz0rh_fD3lQv4VL3WsyYE1HRklCC1z_3Of2o0hGnyyDbmi6AGQ=w1039-h1471-no)
+
+## Plugged into a computer
+
+![How I normally use it](https://lh3.googleusercontent.com/pw/ACtC-3d9xbLxL23QeLm-3gy3-Yt0VHE3IlQ-qyMDqTfdF6Bo7fHkkokACdIs68pmXevu14VzrrCeKj1JmRUiekUNiZe9J9rYIh_pTagvCbKSzpY8Ynp1m6cF4G_jTvtiU5eRtoNCsmU5OLy2SR9kYcCDYSt-AA=s1471-no)
