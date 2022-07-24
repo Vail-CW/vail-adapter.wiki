@@ -19,4 +19,4 @@
 
 <img alt="photo" width="400" src="https://i.imgur.com/txP59kM.jpg">
 
-[Ary's adapter connected to a mobile phone](https://www.youtube.com/watch?v=r9DF-p67cCw)
+[Video: Ary's adapter connected to a mobile phone](https://www.youtube.com/watch?v=r9DF-p67cCw)
