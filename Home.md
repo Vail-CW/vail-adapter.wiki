@@ -1,4 +1,22 @@
-# Setup
+# Vail Adapter
+
+This is a little device that lets you plug a Morse code key or paddle into a computer or mobile phone.
+
+It's similar to the HamRadioSolutions USB Adapter (aka the "VBand adapter"), but has additional functionality:
+
+| Feature | Vail Adapter | [VBand Adapter](https://hamradio.solutions/vband/) |
+| --- | --- | --- |
+| Works with VBand | ✔️ | ✔️ |
+| Works with Vail | ✔️ | ✔️ |
+| Works in background (screen saver or other window focus) | ✔️ | ❌ |
+| Sidetone generation | ✔️ | ❌ |
+| RX tone generation | ✔️ | ❌ |
+| Hardware keyer (can be used with other software) | ✔️ | ❌ |
+| Available for purchase, fully assembled | ❌ | ✔️ |
+| Free/Libre Open Source Software | ✔️ | ❌ |
+| Free firmware updates | ✔️ | ❓ |
+
+# How To Build It
 
 * [Easy Setup](https://github.com/nealey/vail-adapter/blob/master/doc/easy-install.md)
 * [Advanced Setup](https://github.com/nealey/vail-adapter/blob/master/doc/advanced-install.md)
