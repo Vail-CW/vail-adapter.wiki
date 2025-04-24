@@ -12,7 +12,7 @@ It's similar to the HamRadioSolutions USB Adapter (aka the "VBand adapter"), but
 | Sidetone generation | ✔️ | ❌ |
 | RX tone generation | ✔️ | ❌ |
 | Hardware keyer (can be used with other software) | ✔️ | ❌ |
-| Available for purchase, fully assembled | ![image](https://github.com/user-attachments/assets/109759a9-f6df-4514-a38e-a7c379c07472) | ✔️ |
+| Available for purchase, fully assembled | ✔️ | ✔️ |
 | Free/Libre Open Source Software | ✔️ | ❌ |
 | Free firmware updates | ✔️ | ❓ |
 
