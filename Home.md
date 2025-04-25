@@ -12,7 +12,7 @@ It's similar to the HamRadioSolutions USB Adapter (aka the "VBand adapter"), but
 | Sidetone generation | ✔️ | ❌ |
 | RX tone generation | ✔️ | ❌ |
 | Hardware keyer (can be used with other software) | ✔️ | ❌ |
-| Available for purchase, fully assembled | ✔️ | ✔️ |
+| Available for purchase, fully assembled | ✔️(contact ke9bos@pigletradio.org) | ✔️ |
 | Free/Libre Open Source Software | ✔️ | ❌ |
 | Free firmware updates | ✔️ | ❓ |
 
@@ -34,7 +34,7 @@ It's similar to the HamRadioSolutions USB Adapter (aka the "VBand adapter"), but
 
 [Video: Ary's adapter connected to a mobile phone](https://www.youtube.com/watch?v=r9DF-p67cCw)
 
-## Neale Pickett (that's me 😃)
+## Neale Pickett
 
 <img alt="photo" width="400" src="https://i.imgur.com/bprEJBx.jpg">
 <img alt="photo" width="400" src="https://github.com/nealey/vail-adapter/raw/master/doc/vail-adapter-v2.jpg">
