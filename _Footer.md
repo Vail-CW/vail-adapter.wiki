@@ -1,0 +1,1 @@
+There is a [Vail Discord](https://discord.gg/GBzj8cBat7) run by Vail user K6JSC.
