@@ -42,9 +42,9 @@ It's similar to the HamRadioSolutions USB Adapter (aka the "VBand adapter"), but
 ## Rafael Velazquez Vicente
 <img width="146" height="276" alt="image" src="https://github.com/user-attachments/assets/41277ed3-464d-4afe-a343-8041dd480818" />
 
-<img width="549" height="1004" alt="image" src="https://github.com/user-attachments/assets/4a7ca067-c10c-4d53-bbc9-82cf42eaa895" />
+<img width="137" height="251" alt="image" src="https://github.com/user-attachments/assets/4a7ca067-c10c-4d53-bbc9-82cf42eaa895" />
 
-<img width="622" height="1037" alt="image" src="https://github.com/user-attachments/assets/8c9969be-24fb-4f38-ae9f-f2d3f7532dc0" />
+<img width="155" height="259" alt="image" src="https://github.com/user-attachments/assets/8c9969be-24fb-4f38-ae9f-f2d3f7532dc0" />
 
 
 
