@@ -40,6 +40,11 @@ It's similar to the HamRadioSolutions USB Adapter (aka the "VBand adapter"), but
 <img alt="photo" width="400" src="https://github.com/nealey/vail-adapter/raw/master/doc/vail-adapter-v2.jpg">
 
 ## Rafael Velazquez Vicente
+<img width="1170" height="2211" alt="image" src="https://github.com/user-attachments/assets/41277ed3-464d-4afe-a343-8041dd480818" />
+
+<img width="549" height="1004" alt="image" src="https://github.com/user-attachments/assets/4a7ca067-c10c-4d53-bbc9-82cf42eaa895" />
+
+<img width="622" height="1037" alt="image" src="https://github.com/user-attachments/assets/8c9969be-24fb-4f38-ae9f-f2d3f7532dc0" />
 
 
 
