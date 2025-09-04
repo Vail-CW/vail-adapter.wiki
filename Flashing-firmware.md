@@ -1,7 +1,8 @@
 If you want to build your own adapter, it's very simple with the Seeeduino XIAO.
 
 ## Firmware Copy Method
-The following link automates some of the steps below:
+The following link automates some of the steps below (including the reset):
+
 [(https://vail-cw.github.io/vail_web_updater/)](https://vail-cw.github.io/vail_web_updater/)
 
 ### 1. Download the latest firmware
