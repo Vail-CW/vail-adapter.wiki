@@ -1,6 +1,6 @@
 If you want to build your own adapter, it's very simple with the Seeeduino XIAO.
-#Manual Copy Method
-## 1. Download the latest firmware
+## Manual Copy Method
+### 1. Download the latest firmware
 
 Get the latest firmware file from [releases](https://github.com/nealey/vail-adapter/releases).
 The firmware filename ends in `.UF2`.
