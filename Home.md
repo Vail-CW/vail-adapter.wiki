@@ -23,6 +23,11 @@ It's similar to the HamRadioSolutions USB Adapter (aka the "VBand adapter"), but
 
 # Cool People Who Have Built One
 
+## Thomas M5LGM
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/af5cc53b-f954-4ffa-a62d-7ec730873b2c" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/285c5b9c-5f91-4382-89f0-6ffd99d17c83" />
+
+
 ## Ciemon G0TRT
 
 <img alt="photo" width="400" src="https://i.imgur.com/RTbBn1t.jpg">
