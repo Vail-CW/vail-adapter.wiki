@@ -61,12 +61,14 @@ Building one automatically makes you cool, so there's nobody in this category!
 
 # Resources to use with the vail adapter:
 
-Vail Server: https://vail.woozle.org/#
+Vail Server: https://vailmorse.com/
 * Use this site to change settings on your vail adapter.
 * To have a QSO with others online or a group CW party. 
 * Practice your copy listening to fortunes 
 * Listen to yourself with the Echo feature
 
+Vail's training tools ecosystem: https://training.vailmorse.com
+* LOTS of training tools we have developed are located here, many work with the adapter and some do not require one at all!
 
 
 VBand Server: https://hamradio.solutions/vband/
@@ -76,11 +78,6 @@ VBand Server: https://hamradio.solutions/vband/
 
 Morse Invaders: https://morseinvaders.com/
 * Highly Addictive game to practice your sending and protect the city from falling words
-
-
-
-RF Keeper: https://ke9bos.com/
-* Practice Sending Words with vail adapter or practice copying QSOs, States and Callsigns
 
 
 
