@@ -1,1 +1,1 @@
-There is a [Vail Discord](https://discord.gg/GBzj8cBat7) run by Vail user K6JSC.
+There is a [Vail Discord](https://discord.gg/ERceAGnCr7) with hundreds of likeminded CW, Radio, and Maker enthusiasts. We would love to have you!
